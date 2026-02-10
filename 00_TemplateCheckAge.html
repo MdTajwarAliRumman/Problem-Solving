@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Age Checker</title>
+</head>
+
+<body bgcolor="#414141">
+
+    <h3>Enter your age</h3>
+
+    <input type="number" id="ageInput" placeholder="Enter age">
+    <button onclick="checkAge()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkAge() {
+            const age = document.getElementById("ageInput").value;
+
+            if (age >= 18) {
+                document.getElementById("result").innerText = "Adult";
+            } else {
+                document.getElementById("result").innerText = "Not Adult";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
